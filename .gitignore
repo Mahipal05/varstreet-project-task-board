@@ -1,0 +1,13 @@
+TaskBoard.Api/bin/
+TaskBoard.Api/obj/
+TaskBoard.Api/taskboard.db
+TaskBoard.Api/taskboard.db-shm
+TaskBoard.Api/taskboard.db-wal
+TaskBoard.Api/taskboard.db-journal
+task-board-ui/node_modules/
+task-board-ui/dist/
+task-board-ui/.env
+task-board-ui/.npm-cache/
+.dotnet/
+.tools/
+.vs/
